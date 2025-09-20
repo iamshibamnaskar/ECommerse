@@ -1,0 +1,138 @@
+{
+    "Rice":[
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        },
+        {
+            "name":"Basmati Rice",
+            "price":10,
+            "img":"https://fitmencook.com/wp-content/uploads/2024/03/How-to-Cook-Basmati-Rice.jpg"
+        }
+    ],
+    "Daal":[
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        },
+        {
+            "name":"Moong Daal",
+            "price":20,
+            "img":"https://www.indianasapplepie.com/cdn/shop/articles/IMG-8317_520x500_520x500_520x500_520x500_b2808e48-ae02-4737-910e-430ded8658d2_600x.jpg?v=1749591754"
+        }
+    ],
+    "Chana":[
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        },
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        },
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        },
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        },
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        },
+        {
+            "name":"Bhutta",
+            "price":30,
+            "img":"https://fpsstore.in/cdn/shop/products/Bhutta.jpg?v=1641550274"
+        }
+    ]
+}

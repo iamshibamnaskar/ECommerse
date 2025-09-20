@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="sidebar" id="sidebar">
+        
+    </div>
+    <div class="main">
+        <div class="navbar">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="hamb" id="hamb">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3.75 5.25h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5" />
+            </svg>
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="cart" id="cart">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+            </svg>
+
+            <!-- <div class="cartitems" id="cartitems">
+                <div class="cart-item">
+                    <h3>Daal</h3>
+                    <p>10</p>
+                </div>
+
+                <div class="cart-item">
+                    <h3>Daal</h3>
+                    <p>10</p>
+                </div>
+
+                
+            </div> -->
+
+
+        </div>
+        <div class="content">
+            <div class="items" id="items">
+                
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        let hamb = document.getElementById('hamb')
+        let sidebar = document.getElementById('sidebar')
+        let itemsdiv = document.getElementById('items')
+
+        hamb.addEventListener('click', () => {
+            sidebar.classList.toggle('active')
+        })
+
+        document.addEventListener('click', (e) => {
+            if (sidebar.classList.contains('active') && !sidebar.contains(e.target) && e.target != hamb) {
+                sidebar.classList.toggle('active')
+            }
+        })
+
+        let cartData = {}
+
+        function addToCart(name,price) {
+            if (name in cartData){
+                cartData[name] = cartData[name] + Number(price)
+            }else{
+                cartData[name] = Number(price)
+            }
+
+
+            console.log(cartData)
+        }
+
+
+        fetch("./data.json")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            }).then((data)=>{
+                let sidebaritems = ``
+                Object.keys(data).map((key)=>{
+                    let sidebaritem = `
+                    <div class="s-item" onclick="loadData('${key}')">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z" />
+                        </svg>
+
+                        <p>${key}</p>
+                    </div>
+                    `
+                    sidebaritems = sidebaritems + sidebaritem
+                })
+
+                sidebar.innerHTML = sidebaritems
+            })
+
+        
+
+
+        async function loadData(key) {
+            fetch("./data.json")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(data => {
+                let html = ``
+                data[key].map((item)=>{
+                    let itemhtml = `
+                    <div class="item">
+                    <div class="imagecontainer">
+                        <img src="${item.img}"
+                            alt="image">
+                    </div>
+
+                    <div class="itembody">
+                        <h2>${item.name}</h2>
+                        <div class="pr-cr">
+                            <h3>₹ ${item.price}</h3>
+                            <div class="add-cart" onclick="addToCart('${item.name}','${item.price}')">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+                                </svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    `
+                    html = html + itemhtml
+                })
+
+                itemsdiv.innerHTML = html
+            })
+            .catch(error => {
+                console.error('Error fetching or parsing JSON:', error);
+            });
+        }
+
+        loadData("Rice")
+
+    </script>
+
+</body>
+
+</html>
